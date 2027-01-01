@@ -14,3 +14,10 @@ and GitHub fundamentals.
 - Git
 - GitHub
 - VS Code
+## Git Branching Practice
+
+This section is added using a feature branch.
+
+- Created feature/readme-update branch
+- Practiced branch switching
+- Learning Git version control
